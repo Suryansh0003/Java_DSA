@@ -10,5 +10,5 @@ for i in range(n - 1, 0, -1):
 
 
 
-    // change the line of code 12
+    // the error is now resolve
 
